@@ -5237,7 +5237,7 @@ importers:
         version: 5.1.0(@babel/core@7.29.7(supports-color@10.2.2))(cypress@15.12.0)(supports-color@10.2.2)
       '@cypress/webpack-preprocessor':
         specifier: 6.0.2
-        version: 6.0.2(@babel/core@7.29.7(supports-color@10.2.2))(@babel/preset-env@7.29.7(@babel/core@7.29.7(supports-color@10.2.2))(supports-color@10.2.2))(babel-loader@9.2.1(@babel/core@7.29.7(supports-color@10.2.2))(webpack@5.96.1))(supports-color@10.2.2)(webpack@5.96.1)
+        version: 6.0.2(@babel/core@7.29.7(supports-color@10.2.2))(@babel/preset-env@7.29.7(@babel/core@7.29.7(supports-color@10.2.2))(supports-color@10.2.2))(babel-loader@9.2.1(@babel/core@7.29.7(supports-color@10.2.2))(webpack@5.104.1))(supports-color@10.2.2)(webpack@5.104.1)
       '@elastic/eslint-plugin-eui':
         specifier: 4.0.0
         version: 4.0.0(eslint@8.57.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
@@ -6203,13 +6203,13 @@ importers:
         version: 1.64.1
       '@pmmmwh/react-refresh-webpack-plugin':
         specifier: 0.6.3
-        version: 0.6.3(react-refresh@0.19.0)(type-fest@4.41.0)(webpack-hot-middleware@2.26.1)(webpack@5.96.1)
+        version: 0.6.3(react-refresh@0.19.0)(type-fest@4.41.0)(webpack-hot-middleware@2.26.1)(webpack@5.104.1)
       '@redocly/cli':
         specifier: 2.77.0
         version: 2.77.0
       '@rsdoctor/rspack-plugin':
         specifier: 1.6.5
-        version: 1.6.5(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@rspack/core@2.3.4(@swc/helpers@0.5.19))(supports-color@10.2.2)(webpack@5.96.1)
+        version: 1.6.5(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@rspack/core@2.3.4(@swc/helpers@0.5.19))(supports-color@10.2.2)(webpack@5.104.1)
       '@rspack/core':
         specifier: 2.3.4
         version: 2.3.4(@swc/helpers@0.5.19)
@@ -6230,10 +6230,10 @@ importers:
         version: 8.6.19(storybook@8.6.19(prettier@2.8.8)(supports-color@10.2.2))
       '@storybook/addon-styling-webpack':
         specifier: 3.0.2
-        version: 3.0.2(storybook@8.6.19(prettier@2.8.8)(supports-color@10.2.2))(webpack@5.96.1)
+        version: 3.0.2(storybook@8.6.19(prettier@2.8.8)(supports-color@10.2.2))(webpack@5.104.1)
       '@storybook/addon-webpack5-compiler-babel':
         specifier: 4.0.1
-        version: 4.0.1(@rspack/core@2.3.4(@swc/helpers@0.5.19))(supports-color@10.2.2)(webpack@5.96.1)
+        version: 4.0.1(@rspack/core@2.3.4(@swc/helpers@0.5.19))(supports-color@10.2.2)(webpack@5.104.1)
       '@storybook/blocks':
         specifier: 8.6.19
         version: 8.6.19(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(storybook@8.6.19(prettier@2.8.8)(supports-color@10.2.2))
@@ -6575,7 +6575,7 @@ importers:
         version: 29.7.0(@babel/core@7.29.7(supports-color@10.2.2))(supports-color@10.2.2)
       babel-loader:
         specifier: 9.2.1
-        version: 9.2.1(@babel/core@7.29.7(supports-color@10.2.2))(webpack@5.96.1)
+        version: 9.2.1(@babel/core@7.29.7(supports-color@10.2.2))(webpack@5.104.1)
       babel-plugin-add-module-exports:
         specifier: 1.0.4
         version: 1.0.4
@@ -6620,7 +6620,7 @@ importers:
         version: 157.0.2(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
       clean-webpack-plugin:
         specifier: 4.0.0
-        version: 4.0.0(webpack@5.96.1)
+        version: 4.0.0(webpack@5.104.1)
       cli-progress:
         specifier: 3.12.0
         version: 3.12.0
@@ -6632,7 +6632,7 @@ importers:
         version: 0.6.0
       css-loader:
         specifier: 7.1.2
-        version: 7.1.2(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1)
+        version: 7.1.2(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1)
       csstype:
         specifier: 3.0.7
         version: 3.0.7
@@ -6794,7 +6794,7 @@ importers:
         version: 25.0.1(supports-color@10.2.2)
       lighthouse:
         specifier: 13.6.0
-        version: 13.6.0(ajv@8.20.0)(proxy-agent@8.0.3(supports-color@10.2.2))(supports-color@10.2.2)(webpack@5.96.1)(yauzl@3.4.0)
+        version: 13.6.0(ajv@8.20.0)(proxy-agent@8.0.3(supports-color@10.2.2))(supports-color@10.2.2)(webpack@5.104.1)(yauzl@3.4.0)
       lightningcss:
         specifier: 1.33.0
         version: 1.33.0
@@ -6905,7 +6905,7 @@ importers:
         version: 1.108.2
       sass-loader:
         specifier: 10.5.2
-        version: 10.5.2(sass@1.108.2)(webpack@5.96.1)
+        version: 10.5.2(sass@1.108.2)(webpack@5.104.1)
       selenium-webdriver:
         specifier: 4.52.0
         version: 4.52.0
@@ -6920,7 +6920,7 @@ importers:
         version: 8.6.19(prettier@2.8.8)(supports-color@10.2.2)
       style-loader:
         specifier: 4.0.0
-        version: 4.0.0(webpack@5.96.1)
+        version: 4.0.0(webpack@5.104.1)
       stylelint:
         specifier: 18.0.0
         version: 18.0.0
@@ -6959,7 +6959,7 @@ importers:
         version: typescript@7.0.2
       val-loader:
         specifier: 6.0.0
-        version: 6.0.0(webpack@5.96.1)
+        version: 6.0.0(webpack@5.104.1)
       vinyl-fs:
         specifier: 4.0.2
         version: 4.0.2
@@ -6970,11 +6970,11 @@ importers:
         specifier: 4.5.1
         version: 4.5.1
       webpack:
-        specifier: 5.96.1
-        version: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+        specifier: 5.104.1
+        version: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
       webpack-cli:
         specifier: 5.1.4
-        version: 5.1.4(webpack@5.96.1)
+        version: 5.1.4(webpack@5.104.1)
       webpack-merge:
         specifier: 6.0.1
         version: 6.0.1
@@ -15859,6 +15859,12 @@ packages:
     peerDependencies:
       acorn: ^8
 
+  acorn-import-phases@1.0.4:
+    resolution: {integrity: sha512-wKmbr/DDiIXzEOiWrTTUcDm24kQ2vGfZQvM2fwg2vXqR5uW6aapr7ObPtj1th32b9u90/Pf4AItvdTh42fBmVQ==}
+    engines: {node: '>=10.13.0'}
+    peerDependencies:
+      acorn: ^8.14.0
+
   acorn-jsx-walk@2.0.0:
     resolution: {integrity: sha512-uuo6iJj4D4ygkdzd6jPtcxs8vZgDX9YFIkqczGImoypX2fQ4dVImmu3UzA4ynixCIMTrEOWW+95M2HuBaCEOVA==}
 
@@ -18148,6 +18154,9 @@ packages:
 
   es-module-lexer@1.7.0:
     resolution: {integrity: sha512-jEQoCwk8hyb2AZziIOLhDqpm5+2ww5uIE6lkO/6jcOCusfk6LhMHpXXfBLXTZ7Ydyt0j4VoUQv6uGNYbdW+kBA==}
+
+  es-module-lexer@2.3.2:
+    resolution: {integrity: sha512-poHGpORABojJJucnV9KbOavETW8lBVnphkW77ER5/BQ5Fz7oXSoCNek7IH3vR5nRjdsEz926ibFYX8KtLQmdyw==}
 
   es-module-lexer@3.0.2:
     resolution: {integrity: sha512-BuIB67FngDSyQ/dpQNOZybwdEBDUGJQvOqwWr4ha/ufYiqzuEwPkKO2zLhRAgay28tStRIHUeWmszZAJo3GCOg==}
@@ -25020,8 +25029,8 @@ packages:
   webpack-virtual-modules@0.6.2:
     resolution: {integrity: sha512-66/V2i5hQanC51vBQKPH4aI8NMAcBW59FVBs+rC7eGHupMyfn34q7rZIE+ETlJ+XTevqfUhVVBgSUNSW2flEUQ==}
 
-  webpack@5.96.1:
-    resolution: {integrity: sha512-l2LlBSvVZGhL4ZrPwyr8+37AunkcYj5qh8o6u2/2rzoPc8gxFJkLj1WxNgooi9pnoc06jh0BjuXnamM4qlujZA==}
+  webpack@5.104.1:
+    resolution: {integrity: sha512-Qphch25abbMNtekmEGJmeRUhLDbe+QfiWTiqpKYkpCOWY64v9eyl+KRRLmqOFA2AvKPpc9DC6+u2n76tQLBoaA==}
     engines: {node: '>=10.13.0'}
     hasBin: true
     peerDependencies:
@@ -26897,15 +26906,15 @@ snapshots:
       tunnel-agent: 0.6.0
       uuid: 8.3.2
 
-  '@cypress/webpack-preprocessor@6.0.2(@babel/core@7.29.7(supports-color@10.2.2))(@babel/preset-env@7.29.7(@babel/core@7.29.7(supports-color@10.2.2))(supports-color@10.2.2))(babel-loader@9.2.1(@babel/core@7.29.7(supports-color@10.2.2))(webpack@5.96.1))(supports-color@10.2.2)(webpack@5.96.1)':
+  '@cypress/webpack-preprocessor@6.0.2(@babel/core@7.29.7(supports-color@10.2.2))(@babel/preset-env@7.29.7(@babel/core@7.29.7(supports-color@10.2.2))(supports-color@10.2.2))(babel-loader@9.2.1(@babel/core@7.29.7(supports-color@10.2.2))(webpack@5.104.1))(supports-color@10.2.2)(webpack@5.104.1)':
     dependencies:
       '@babel/core': 7.29.7(supports-color@10.2.2)
       '@babel/preset-env': 7.29.7(@babel/core@7.29.7(supports-color@10.2.2))(supports-color@10.2.2)
-      babel-loader: 9.2.1(@babel/core@7.29.7(supports-color@10.2.2))(webpack@5.96.1)
+      babel-loader: 9.2.1(@babel/core@7.29.7(supports-color@10.2.2))(webpack@5.104.1)
       bluebird: 3.7.1
       debug: 4.4.3(supports-color@10.2.2)
       lodash: 4.18.1
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
     transitivePeerDependencies:
       - supports-color
 
@@ -29740,7 +29749,7 @@ snapshots:
     dependencies:
       playwright: 1.64.1
 
-  '@pmmmwh/react-refresh-webpack-plugin@0.6.3(react-refresh@0.19.0)(type-fest@4.41.0)(webpack-hot-middleware@2.26.1)(webpack@5.96.1)':
+  '@pmmmwh/react-refresh-webpack-plugin@0.6.3(react-refresh@0.19.0)(type-fest@4.41.0)(webpack-hot-middleware@2.26.1)(webpack@5.104.1)':
     dependencies:
       anser: 2.3.5
       core-js-pure: 3.50.0
@@ -29749,7 +29758,7 @@ snapshots:
       react-refresh: 0.19.0
       schema-utils: 4.5.0
       source-map: 0.7.6
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
     optionalDependencies:
       type-fest: 4.41.0
       webpack-hot-middleware: 2.26.1
@@ -29890,13 +29899,13 @@ snapshots:
 
   '@rsdoctor/client@1.6.5': {}
 
-  '@rsdoctor/core@1.6.5(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@rspack/core@2.3.4(@swc/helpers@0.5.19))(supports-color@10.2.2)(webpack@5.96.1)':
+  '@rsdoctor/core@1.6.5(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@rspack/core@2.3.4(@swc/helpers@0.5.19))(supports-color@10.2.2)(webpack@5.104.1)':
     dependencies:
       '@rsbuild/plugin-check-syntax': 1.6.1
-      '@rsdoctor/graph': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1)
-      '@rsdoctor/sdk': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(supports-color@10.2.2)(webpack@5.96.1)
-      '@rsdoctor/types': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1)
-      '@rsdoctor/utils': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1)
+      '@rsdoctor/graph': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1)
+      '@rsdoctor/sdk': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(supports-color@10.2.2)(webpack@5.104.1)
+      '@rsdoctor/types': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1)
+      '@rsdoctor/utils': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1)
       '@rspack/resolver': 0.2.8(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)
       browserslist-load-config: 1.0.3
       enhanced-resolve: 5.26.0
@@ -29915,10 +29924,10 @@ snapshots:
       - utf-8-validate
       - webpack
 
-  '@rsdoctor/graph@1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1)':
+  '@rsdoctor/graph@1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1)':
     dependencies:
-      '@rsdoctor/types': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1)
-      '@rsdoctor/utils': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1)
+      '@rsdoctor/types': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1)
+      '@rsdoctor/utils': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1)
       es-toolkit: 1.52.0
       path-browserify: 1.0.1
       source-map: 0.7.6
@@ -29926,13 +29935,13 @@ snapshots:
       - '@rspack/core'
       - webpack
 
-  '@rsdoctor/rspack-plugin@1.6.5(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@rspack/core@2.3.4(@swc/helpers@0.5.19))(supports-color@10.2.2)(webpack@5.96.1)':
+  '@rsdoctor/rspack-plugin@1.6.5(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@rspack/core@2.3.4(@swc/helpers@0.5.19))(supports-color@10.2.2)(webpack@5.104.1)':
     dependencies:
-      '@rsdoctor/core': 1.6.5(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@rspack/core@2.3.4(@swc/helpers@0.5.19))(supports-color@10.2.2)(webpack@5.96.1)
-      '@rsdoctor/graph': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1)
-      '@rsdoctor/sdk': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(supports-color@10.2.2)(webpack@5.96.1)
-      '@rsdoctor/types': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1)
-      '@rsdoctor/utils': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1)
+      '@rsdoctor/core': 1.6.5(@emnapi/core@1.11.1)(@emnapi/runtime@1.11.1)(@rspack/core@2.3.4(@swc/helpers@0.5.19))(supports-color@10.2.2)(webpack@5.104.1)
+      '@rsdoctor/graph': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1)
+      '@rsdoctor/sdk': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(supports-color@10.2.2)(webpack@5.104.1)
+      '@rsdoctor/types': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1)
+      '@rsdoctor/utils': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1)
     optionalDependencies:
       '@rspack/core': 2.3.4(@swc/helpers@0.5.19)
     transitivePeerDependencies:
@@ -29944,12 +29953,12 @@ snapshots:
       - utf-8-validate
       - webpack
 
-  '@rsdoctor/sdk@1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(supports-color@10.2.2)(webpack@5.96.1)':
+  '@rsdoctor/sdk@1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(supports-color@10.2.2)(webpack@5.104.1)':
     dependencies:
       '@rsdoctor/client': 1.6.5
-      '@rsdoctor/graph': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1)
-      '@rsdoctor/types': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1)
-      '@rsdoctor/utils': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1)
+      '@rsdoctor/graph': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1)
+      '@rsdoctor/types': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1)
+      '@rsdoctor/utils': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1)
       launch-editor: 2.14.2
       safer-buffer: 2.1.2
       socket.io: 4.8.1(supports-color@10.2.2)
@@ -29961,7 +29970,7 @@ snapshots:
       - utf-8-validate
       - webpack
 
-  '@rsdoctor/types@1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1)':
+  '@rsdoctor/types@1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1)':
     dependencies:
       '@types/connect': 3.4.38
       '@types/estree': 1.0.5
@@ -29969,12 +29978,12 @@ snapshots:
       source-map: 0.7.6
     optionalDependencies:
       '@rspack/core': 2.3.4(@swc/helpers@0.5.19)
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
 
-  '@rsdoctor/utils@1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1)':
+  '@rsdoctor/utils@1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1)':
     dependencies:
       '@babel/code-frame': 7.26.2
-      '@rsdoctor/types': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1)
+      '@rsdoctor/types': 1.6.5(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1)
       '@types/estree': 1.0.5
       acorn: 8.18.0
       acorn-import-attributes: 1.9.5(acorn@8.18.0)
@@ -30127,7 +30136,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@sentry/bundler-plugins@11.16.0(webpack@5.96.1)':
+  '@sentry/bundler-plugins@11.16.0(webpack@5.104.1)':
     dependencies:
       '@sentry/core': 11.16.0
       dotenv: 17.4.2
@@ -30136,7 +30145,7 @@ snapshots:
       oxc-parser: 0.152.0
       sentry: 0.50.0
     optionalDependencies:
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
 
   '@sentry/conventions@0.34.0': {}
 
@@ -30144,10 +30153,10 @@ snapshots:
     dependencies:
       '@sentry/conventions': 0.34.0
 
-  '@sentry/node@11.16.0(webpack@5.96.1)':
+  '@sentry/node@11.16.0(webpack@5.104.1)':
     dependencies:
       '@opentelemetry/api': 1.10.0
-      '@sentry/bundler-plugins': 11.16.0(webpack@5.96.1)
+      '@sentry/bundler-plugins': 11.16.0(webpack@5.104.1)
       '@sentry/conventions': 0.34.0
       '@sentry/core': 11.16.0
       '@sentry/opentelemetry': 11.16.0(@opentelemetry/api@1.10.0)
@@ -30397,10 +30406,10 @@ snapshots:
       storybook: 8.6.19(prettier@2.8.8)(supports-color@10.2.2)
       ts-dedent: 2.3.0
 
-  '@storybook/addon-styling-webpack@3.0.2(storybook@8.6.19(prettier@2.8.8)(supports-color@10.2.2))(webpack@5.96.1)':
+  '@storybook/addon-styling-webpack@3.0.2(storybook@8.6.19(prettier@2.8.8)(supports-color@10.2.2))(webpack@5.104.1)':
     dependencies:
       storybook: 8.6.19(prettier@2.8.8)(supports-color@10.2.2)
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
 
   '@storybook/addon-toolbars@8.6.19(storybook@8.6.19(prettier@2.8.8)(supports-color@10.2.2))':
     dependencies:
@@ -30411,10 +30420,10 @@ snapshots:
       memoizerific: 1.11.3
       storybook: 8.6.19(prettier@2.8.8)(supports-color@10.2.2)
 
-  '@storybook/addon-webpack5-compiler-babel@4.0.1(@rspack/core@2.3.4(@swc/helpers@0.5.19))(supports-color@10.2.2)(webpack@5.96.1)':
+  '@storybook/addon-webpack5-compiler-babel@4.0.1(@rspack/core@2.3.4(@swc/helpers@0.5.19))(supports-color@10.2.2)(webpack@5.104.1)':
     dependencies:
       '@babel/core': 7.29.7(supports-color@10.2.2)
-      babel-loader: 10.1.1(@babel/core@7.29.7(supports-color@10.2.2))(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1)
+      babel-loader: 10.1.1(@babel/core@7.29.7(supports-color@10.2.2))(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1)
     transitivePeerDependencies:
       - '@rspack/core'
       - supports-color
@@ -30437,23 +30446,23 @@ snapshots:
       case-sensitive-paths-webpack-plugin: 2.4.0
       cjs-module-lexer: 1.4.3
       constants-browserify: 1.0.0
-      css-loader: 6.11.0(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1)
+      css-loader: 6.11.0(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1)
       es-module-lexer: 1.7.0
-      fork-ts-checker-webpack-plugin: 8.0.0(typescript@6.0.3)(webpack@5.96.1)
-      html-webpack-plugin: 5.6.8(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1)
+      fork-ts-checker-webpack-plugin: 8.0.0(typescript@6.0.3)(webpack@5.104.1)
+      html-webpack-plugin: 5.6.8(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1)
       magic-string: 0.30.21
       path-browserify: 1.0.1
       process: 0.11.10
       semver: 7.8.6
       storybook: 8.6.19(prettier@2.8.8)(supports-color@10.2.2)
-      style-loader: 3.3.4(webpack@5.96.1)
-      terser-webpack-plugin: 5.3.17(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack@5.96.1)
+      style-loader: 3.3.4(webpack@5.104.1)
+      terser-webpack-plugin: 5.3.17(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack@5.104.1)
       ts-dedent: 2.3.0
       url: 0.11.4
       util: 0.12.5
       util-deprecate: 1.0.2
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
-      webpack-dev-middleware: 6.1.3(webpack@5.96.1)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack-dev-middleware: 6.1.3(webpack@5.104.1)
       webpack-hot-middleware: 2.26.1
       webpack-virtual-modules: 0.6.2
     optionalDependencies:
@@ -30525,7 +30534,7 @@ snapshots:
     dependencies:
       '@storybook/core-webpack': 8.6.19(storybook@8.6.19(prettier@2.8.8)(supports-color@10.2.2))
       '@storybook/react': 8.6.19(@storybook/test@8.6.19(storybook@8.6.19(prettier@2.8.8)(supports-color@10.2.2)))(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(storybook@8.6.19(prettier@2.8.8)(supports-color@10.2.2))(typescript@6.0.3)
-      '@storybook/react-docgen-typescript-plugin': 1.0.6--canary.9.cd77847.0(supports-color@10.2.2)(typescript@6.0.3)(webpack@5.96.1)
+      '@storybook/react-docgen-typescript-plugin': 1.0.6--canary.9.cd77847.0(supports-color@10.2.2)(typescript@6.0.3)(webpack@5.104.1)
       '@types/semver': 7.8.0
       find-up: 5.0.0
       magic-string: 0.30.21
@@ -30536,7 +30545,7 @@ snapshots:
       semver: 7.8.6
       storybook: 8.6.19(prettier@2.8.8)(supports-color@10.2.2)
       tsconfig-paths: 4.2.0
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
     optionalDependencies:
       typescript: 6.0.3
     transitivePeerDependencies:
@@ -30551,7 +30560,7 @@ snapshots:
     dependencies:
       storybook: 8.6.19(prettier@2.8.8)(supports-color@10.2.2)
 
-  '@storybook/react-docgen-typescript-plugin@1.0.6--canary.9.cd77847.0(supports-color@10.2.2)(typescript@6.0.3)(webpack@5.96.1)':
+  '@storybook/react-docgen-typescript-plugin@1.0.6--canary.9.cd77847.0(supports-color@10.2.2)(typescript@6.0.3)(webpack@5.104.1)':
     dependencies:
       debug: 4.4.3(supports-color@10.2.2)
       endent: 2.1.0
@@ -30561,7 +30570,7 @@ snapshots:
       react-docgen-typescript: 2.4.0(typescript@6.0.3)
       tslib: 2.9.1
       typescript: 6.0.3
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
     transitivePeerDependencies:
       - supports-color
 
@@ -31891,20 +31900,20 @@ snapshots:
       '@webassemblyjs/ast': 1.14.1
       '@xtuc/long': 4.2.2
 
-  '@webpack-cli/configtest@2.1.1(webpack-cli@5.1.4)(webpack@5.96.1)':
+  '@webpack-cli/configtest@2.1.1(webpack-cli@5.1.4)(webpack@5.104.1)':
     dependencies:
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
-      webpack-cli: 5.1.4(webpack@5.96.1)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack-cli: 5.1.4(webpack@5.104.1)
 
-  '@webpack-cli/info@2.0.2(webpack-cli@5.1.4)(webpack@5.96.1)':
+  '@webpack-cli/info@2.0.2(webpack-cli@5.1.4)(webpack@5.104.1)':
     dependencies:
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
-      webpack-cli: 5.1.4(webpack@5.96.1)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack-cli: 5.1.4(webpack@5.104.1)
 
-  '@webpack-cli/serve@2.0.5(webpack-cli@5.1.4)(webpack@5.96.1)':
+  '@webpack-cli/serve@2.0.5(webpack-cli@5.1.4)(webpack@5.104.1)':
     dependencies:
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
-      webpack-cli: 5.1.4(webpack@5.96.1)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack-cli: 5.1.4(webpack@5.104.1)
 
   '@wojtekmaj/enzyme-adapter-react-17@0.6.7(enzyme@3.11.0)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
@@ -31999,6 +32008,10 @@ snapshots:
       acorn-walk: 8.3.5
 
   acorn-import-attributes@1.9.5(acorn@8.18.0):
+    dependencies:
+      acorn: 8.18.0
+
+  acorn-import-phases@1.0.4(acorn@8.18.0):
     dependencies:
       acorn: 8.18.0
 
@@ -32372,20 +32385,20 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  babel-loader@10.1.1(@babel/core@7.29.7(supports-color@10.2.2))(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1):
+  babel-loader@10.1.1(@babel/core@7.29.7(supports-color@10.2.2))(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1):
     dependencies:
       '@babel/core': 7.29.7(supports-color@10.2.2)
       find-up: 5.0.0
     optionalDependencies:
       '@rspack/core': 2.3.4(@swc/helpers@0.5.19)
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
 
-  babel-loader@9.2.1(@babel/core@7.29.7(supports-color@10.2.2))(webpack@5.96.1):
+  babel-loader@9.2.1(@babel/core@7.29.7(supports-color@10.2.2))(webpack@5.104.1):
     dependencies:
       '@babel/core': 7.29.7(supports-color@10.2.2)
       find-cache-dir: 4.0.0
       schema-utils: 4.5.0
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
 
   babel-plugin-add-module-exports@1.0.4: {}
 
@@ -33107,10 +33120,10 @@ snapshots:
     dependencies:
       escape-string-regexp: 4.0.0
 
-  clean-webpack-plugin@4.0.0(webpack@5.96.1):
+  clean-webpack-plugin@4.0.0(webpack@5.104.1):
     dependencies:
       del: 4.1.1
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
 
   cli-boxes@3.0.0: {}
 
@@ -33495,7 +33508,7 @@ snapshots:
     dependencies:
       hyphenate-style-name: 1.1.0
 
-  css-loader@6.11.0(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1):
+  css-loader@6.11.0(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1):
     dependencies:
       icss-utils: 5.1.0(postcss@8.5.32)
       postcss: 8.5.32
@@ -33507,9 +33520,9 @@ snapshots:
       semver: 7.8.6
     optionalDependencies:
       '@rspack/core': 2.3.4(@swc/helpers@0.5.19)
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
 
-  css-loader@7.1.2(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1):
+  css-loader@7.1.2(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1):
     dependencies:
       icss-utils: 5.1.0(postcss@8.5.32)
       postcss: 8.5.32
@@ -33521,7 +33534,7 @@ snapshots:
       semver: 7.8.6
     optionalDependencies:
       '@rspack/core': 2.3.4(@swc/helpers@0.5.19)
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
 
   css-select@4.3.0:
     dependencies:
@@ -34591,6 +34604,8 @@ snapshots:
 
   es-module-lexer@1.7.0: {}
 
+  es-module-lexer@2.3.2: {}
+
   es-module-lexer@3.0.2: {}
 
   es-object-atoms@1.1.2:
@@ -35351,7 +35366,7 @@ snapshots:
 
   forever-agent@0.6.1: {}
 
-  fork-ts-checker-webpack-plugin@8.0.0(typescript@6.0.3)(webpack@5.96.1):
+  fork-ts-checker-webpack-plugin@8.0.0(typescript@6.0.3)(webpack@5.104.1):
     dependencies:
       '@babel/code-frame': 7.29.7
       chalk: 4.1.2
@@ -35366,7 +35381,7 @@ snapshots:
       semver: 7.8.6
       tapable: 2.3.3
       typescript: 6.0.3
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
 
   form-data-encoder@1.7.2: {}
 
@@ -36031,7 +36046,7 @@ snapshots:
 
   html-void-elements@3.0.0: {}
 
-  html-webpack-plugin@5.6.8(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.96.1):
+  html-webpack-plugin@5.6.8(@rspack/core@2.3.4(@swc/helpers@0.5.19))(webpack@5.104.1):
     dependencies:
       '@types/html-minifier-terser': 6.1.0
       html-minifier-terser: 6.1.0
@@ -36040,7 +36055,7 @@ snapshots:
       tapable: 2.3.3
     optionalDependencies:
       '@rspack/core': 2.3.4(@swc/helpers@0.5.19)
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
 
   htmlparser2@10.0.0:
     dependencies:
@@ -37454,10 +37469,10 @@ snapshots:
 
   lighthouse-stack-packs@1.12.3: {}
 
-  lighthouse@13.6.0(ajv@8.20.0)(proxy-agent@8.0.3(supports-color@10.2.2))(supports-color@10.2.2)(webpack@5.96.1)(yauzl@3.4.0):
+  lighthouse@13.6.0(ajv@8.20.0)(proxy-agent@8.0.3(supports-color@10.2.2))(supports-color@10.2.2)(webpack@5.104.1)(yauzl@3.4.0):
     dependencies:
       '@paulirish/trace_engine': 0.0.67
-      '@sentry/node': 11.16.0(webpack@5.96.1)
+      '@sentry/node': 11.16.0(webpack@5.104.1)
       ajv-formats: 3.0.1(ajv@8.20.0)
       axe-core: 4.14.0
       chrome-launcher: 1.2.2(supports-color@10.2.2)
@@ -40932,14 +40947,14 @@ snapshots:
       sass-embedded-win32-arm64: 1.108.2
       sass-embedded-win32-x64: 1.108.2
 
-  sass-loader@10.5.2(sass@1.108.2)(webpack@5.96.1):
+  sass-loader@10.5.2(sass@1.108.2)(webpack@5.104.1):
     dependencies:
       klona: 2.0.6
       loader-utils: 2.0.4
       neo-async: 2.6.2
       schema-utils: 3.3.0
       semver: 7.8.6
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
     optionalDependencies:
       sass: 1.108.2
 
@@ -41609,13 +41624,13 @@ snapshots:
 
   stubborn-utils@1.0.2: {}
 
-  style-loader@3.3.4(webpack@5.96.1):
+  style-loader@3.3.4(webpack@5.104.1):
     dependencies:
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
 
-  style-loader@4.0.0(webpack@5.96.1):
+  style-loader@4.0.0(webpack@5.104.1):
     dependencies:
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
 
   style-mod@4.1.5: {}
 
@@ -41870,13 +41885,13 @@ snapshots:
       ansi-escapes: 7.3.0
       supports-hyperlinks: 4.6.0
 
-  terser-webpack-plugin@5.3.17(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack@5.96.1):
+  terser-webpack-plugin@5.3.17(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack@5.104.1):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.5.0
       terser: 5.51.4
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
     optionalDependencies:
       '@swc/core': 1.16.22(@swc/helpers@0.5.19)
       esbuild: 0.28.1
@@ -42517,9 +42532,9 @@ snapshots:
       '@types/istanbul-lib-coverage': 2.0.6
       convert-source-map: 2.0.0
 
-  val-loader@6.0.0(webpack@5.96.1):
+  val-loader@6.0.0(webpack@5.104.1):
     dependencies:
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
 
   validate-npm-package-license@3.0.4:
     dependencies:
@@ -42941,12 +42956,12 @@ snapshots:
 
   webidl-conversions@8.0.1: {}
 
-  webpack-cli@5.1.4(webpack@5.96.1):
+  webpack-cli@5.1.4(webpack@5.104.1):
     dependencies:
       '@discoveryjs/json-ext': 0.5.7
-      '@webpack-cli/configtest': 2.1.1(webpack-cli@5.1.4)(webpack@5.96.1)
-      '@webpack-cli/info': 2.0.2(webpack-cli@5.1.4)(webpack@5.96.1)
-      '@webpack-cli/serve': 2.0.5(webpack-cli@5.1.4)(webpack@5.96.1)
+      '@webpack-cli/configtest': 2.1.1(webpack-cli@5.1.4)(webpack@5.104.1)
+      '@webpack-cli/info': 2.0.2(webpack-cli@5.1.4)(webpack@5.104.1)
+      '@webpack-cli/serve': 2.0.5(webpack-cli@5.1.4)(webpack@5.104.1)
       colorette: 2.0.20
       commander: 10.0.1
       cross-spawn: 7.1.2
@@ -42955,10 +42970,10 @@ snapshots:
       import-local: 3.2.0
       interpret: 3.1.1
       rechoir: 0.8.0
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
       webpack-merge: 5.10.0
 
-  webpack-dev-middleware@6.1.3(webpack@5.96.1):
+  webpack-dev-middleware@6.1.3(webpack@5.104.1):
     dependencies:
       colorette: 2.0.20
       memfs: 3.5.3
@@ -42966,7 +42981,7 @@ snapshots:
       range-parser: 1.3.0
       schema-utils: 4.5.0
     optionalDependencies:
-      webpack: 5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
+      webpack: 5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4)
 
   webpack-hot-middleware@2.26.1:
     dependencies:
@@ -42990,18 +43005,20 @@ snapshots:
 
   webpack-virtual-modules@0.6.2: {}
 
-  webpack@5.96.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4):
+  webpack@5.104.1(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack-cli@5.1.4):
     dependencies:
       '@types/eslint-scope': 3.7.7
       '@types/estree': 1.0.9
+      '@types/json-schema': 7.0.15
       '@webassemblyjs/ast': 1.14.1
       '@webassemblyjs/wasm-edit': 1.14.1
       '@webassemblyjs/wasm-parser': 1.14.1
       acorn: 8.18.0
+      acorn-import-phases: 1.0.4(acorn@8.18.0)
       browserslist: 4.29.5
       chrome-trace-event: 1.0.4
       enhanced-resolve: 5.26.0
-      es-module-lexer: 1.7.0
+      es-module-lexer: 2.3.2
       eslint-scope: 5.1.1
       events: 3.3.0
       glob-to-regexp: 0.4.1
@@ -43010,13 +43027,13 @@ snapshots:
       loader-runner: 4.3.2
       mime-types: 2.1.35
       neo-async: 2.6.2
-      schema-utils: 3.3.0
+      schema-utils: 4.5.0
       tapable: 2.3.3
-      terser-webpack-plugin: 5.3.17(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack@5.96.1)
+      terser-webpack-plugin: 5.3.17(@swc/core@1.16.22(@swc/helpers@0.5.19))(esbuild@0.28.1)(uglify-js@3.19.3)(webpack@5.104.1)
       watchpack: 2.5.2
       webpack-sources: 3.6.0
     optionalDependencies:
-      webpack-cli: 5.1.4(webpack@5.96.1)
+      webpack-cli: 5.1.4(webpack@5.104.1)
     transitivePeerDependencies:
       - '@swc/core'
       - esbuild
