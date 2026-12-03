@@ -1777,7 +1777,7 @@
     "@emotion/jest": "11.11.0",
     "@eslint-community/eslint-plugin-eslint-comments": "4.4.1",
     "@fast-check/jest": "2.1.1",
-    "@hey-api/openapi-ts": "0.90.10",
+    "@hey-api/openapi-ts": "0.97.3",
     "@jest/console": "29.7.0",
     "@jest/reporters": "29.7.0",
     "@jest/transform": "29.7.0",
